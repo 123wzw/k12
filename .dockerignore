@@ -1,0 +1,11 @@
+.git
+.gitignore
+*.md
+*.txt
+vendor/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
